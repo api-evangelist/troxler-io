@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Troxler is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://troxler.io/
+Troxler provides a sports prediction market analytics platform, aggregating pricing data from major prediction markets such as Kalshi and Polymarket. It offers real-time and historical price feeds for a wide range of sports including NFL, NBA, NHL, MLB, college basketball and football, PGA golf, and more. Users can access daily boards, futures, and prop market data via its API to build quantitative research, betting strategies, and data-driven insights.
+
+**Areas:** Company · Sports · Prediction-Market · Analytics · API · Data
+
+## Troxler on APIs.io
+
+Everything profiled for Troxler is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/troxler-io/](https://apis.io/providers/troxler-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Troxler API](https://apis.io/apis/troxler-io/troxler-api/) — Outing-level MLB signals API for institutional clients. Provides game and signal data with authentication via API key.
+- [Troxler Account API](https://apis.io/apis/troxler-io/troxler-io-account-api/) — The calling key: its identity and its own recorded usage. `/me` by construction — no key can ask about another.
+- [Troxler Games API](https://apis.io/apis/troxler-io/troxler-io-games-api/) — The game spine. Each game carries a `data_coverage` block — pitch coverage is proven per game, not asserted.
+- [Troxler Health API](https://apis.io/apis/troxler-io/troxler-io-health-api/) — The health API from Troxler, for health.
+- [Troxler Outings API](https://apis.io/apis/troxler-io/troxler-io-outings-api/) — Every catalogued signal computed over one pitcher's outing.
+- [Troxler Signals API](https://apis.io/apis/troxler-io/troxler-io-signals-api/) — The published catalogue: name, version, definition, and point-in-time guarantee for every signal we sell. Public by design.
+- [Troxler Status API](https://apis.io/apis/troxler-io/troxler-io-status-api/) — Coverage and freshness over the whole ledger.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Troxler Agentic Access](https://apis.io/agentic-access/troxler-io/troxler-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Troxler Io Context](https://apis.io/jsonld/troxler-io/troxler-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Troxler API Rules](https://apis.io/rules/troxler-io/troxler-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Troxler Authentication](https://apis.io/security/troxler-io/troxler-io-authentication/)
+- [Troxler Domain Security](https://apis.io/security/troxler-io/troxler-io-domain-security/)
+- [Troxler Vulnerability Disclosure](https://apis.io/security/troxler-io/troxler-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Troxler Plans Pricing](https://apis.io/plans/troxler-io/troxler-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://troxler.io/)
+- [API reference](https://api.troxler.io/docs)
+- [Pricing](https://troxler.io/pricing/)
+- [Sign up](https://troxler.io/signup/)
+- [Security](https://troxler.io/contact/)
+- [Terms of service](https://troxler.io/terms/)
+- [Privacy policy](https://troxler.io/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 51.7** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 58.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 39.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/troxler-io/](https://apis.io/providers/troxler-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Troxler: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/troxler-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
